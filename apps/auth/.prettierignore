@@ -1,0 +1,16 @@
+# node_modules
+node_modules
+
+# compiled output
+build
+dist
+output
+
+# editor
+vscode
+
+# lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lock
